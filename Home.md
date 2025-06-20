@@ -1,1 +1,3 @@
-Welcome to the actions wiki!
+# Welcome to the actions wiki!
+
+Posso usar markdown e outros formatos.
