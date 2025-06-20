@@ -1,1 +1,1 @@
-Isso é um footer
+Isso é um footer (é uma página chamada `_Footer`)
